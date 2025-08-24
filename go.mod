@@ -23,7 +23,7 @@ require (
 	k8s.io/client-go v0.27.11
 	k8s.io/code-generator v0.27.11
 	k8s.io/kubectl v0.27.11
-	k8s.io/utils v0.0.0-20230505201702-9f6742963106
+	k8s.io/utils v0.0.0-20250820121507-0af2bda4dd1d
 	knative.dev/pkg v0.0.0-20231011201526-df28feae6d34
 	sigs.k8s.io/controller-runtime v0.15.3
 	sigs.k8s.io/yaml v1.3.0
