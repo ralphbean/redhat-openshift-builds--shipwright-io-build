@@ -1,6 +1,8 @@
 module github.com/shipwright-io/build
 
-go 1.22.0
+go 1.24.0
+
+toolchain go1.24.6
 
 require (
 	github.com/docker/cli v26.0.0+incompatible
@@ -102,7 +104,7 @@ require (
 	golang.org/x/mod v0.21.0 // indirect
 	golang.org/x/net v0.33.0 // indirect
 	golang.org/x/oauth2 v0.23.0 // indirect
-	golang.org/x/sync v0.11.0 // indirect
+	golang.org/x/sync v0.17.0 // indirect
 	golang.org/x/sys v0.30.0 // indirect
 	golang.org/x/term v0.29.0 // indirect
 	golang.org/x/text v0.22.0 // indirect
