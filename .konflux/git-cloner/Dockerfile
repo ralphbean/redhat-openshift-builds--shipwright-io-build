@@ -31,7 +31,8 @@ ENTRYPOINT ["/ko-app/git"]
 
 LABEL \
     com.redhat.component="openshift-builds-git-cloner" \
-    name="openshift-builds/git-cloner" \
+    cpe="cpe:/a:redhat:openshift_builds:1.3::el9" \
+    name="openshift-builds/openshift-builds-git-cloner-rhel9" \
     version="v1.3.0" \
     summary="Red Hat OpenShift Builds Git Cloner" \
     maintainer="openshift-builds@redhat.com" \
