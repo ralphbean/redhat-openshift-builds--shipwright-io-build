@@ -13,7 +13,8 @@ ENTRYPOINT ["./openshift-builds-webhook"]
 
 LABEL \
     com.redhat.component="openshift-builds-webhook" \
-    name="openshift-builds/webhook" \
+    name="openshift-builds/openshift-builds-webhook-rhel9" \
+    cpe="cpe:/a:redhat:openshift_builds:1.2::el9" \
     version="v1.1.0" \
     summary="Red Hat OpenShift Builds webhook" \
     maintainer="openshift-builds@redhat.com" \
