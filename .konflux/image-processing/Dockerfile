@@ -29,7 +29,8 @@ ENTRYPOINT ["/ko-app/image-processing"]
 
 LABEL \
     com.redhat.component="openshift-builds-image-processing" \
-    name="openshift-builds/image-processing" \
+    name="openshift-builds/openshift-builds-image-processing-rhel9" \
+    cpe="cpe:/a:redhat:openshift_builds:1.3::el9" \
     version="v1.3.0" \
     summary="Red Hat OpenShift Builds Image Processing" \
     maintainer="openshift-builds@redhat.com" \
