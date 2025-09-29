@@ -22,7 +22,8 @@ ENTRYPOINT ["/ko-app/waiter"]
 
 LABEL \
     com.redhat.component="openshift-builds-waiter" \
-    name="openshift-builds/waiter" \
+    name="openshift-builds/openshift-builds-waiters-rhel9" \
+    cpe="cpe:/a:redhat:openshift_builds:1.2::el9" \
     version="v1.1.0" \
     summary="Red Hat OpenShift Builds Waiter" \
     maintainer="openshift-builds@redhat.com" \
